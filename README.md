@@ -4,6 +4,8 @@ An interactive SCP client for the command line, inspired by the classic `ncftp`.
 
 `ncscp` uses your local `ssh` and `scp` binaries, so it respects your existing `~/.ssh/config`, keys, and known hosts out of the box. No extra Python libraries required.
 
+**NOTE:** This was 100% written by Claude.  I don't know Python.  Adjust your tinfoil hat accordingly.  If you're a Python dev and want to do a code review I would welcome that very much.
+
 ---
 
 ## Features
