@@ -63,7 +63,7 @@ class RemoteSession:
         return args
 
     def _scp_base(self):
-        args = ["scp", "-q"]
+        args = ["scp", "-O", "-q"]
         if self.port:
             args += ["-P", str(self.port)]
         if self.identity:
